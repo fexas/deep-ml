@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**133** solved · 72 problems · 0 labs · 61 math
+**134** solved · 72 problems · 0 labs · 61 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -150,6 +150,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-11-01 | [solution](math/0026-maximum-likelihood-and-map) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-11-01 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
 | [Risk Functions of Estimators: Mean, Median, Constant and Shrinkage; Bayes Risk and Minimax](https://www.deep-ml.com/math-problems/397) | hard | 2026-11-05 | [solution](math/0397-risk-functions-of-estimators-mean-median-constant-and-shrinkage-bayes-risk-and-minimax) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Fade to static](https://www.deep-ml.com/intuition/fade-to-static) | easy | 2026-12-09 | [solution](intuition/fade-to-static-fade-to-static) |
 
 ---
 

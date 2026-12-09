@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T07:55:26.994Z",
+  "generated_at": "2026-12-09T12:54:33.946Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1607,6 +1607,19 @@
       "path": "math/0340-width-versus-depth-gpt-oss-20b-and-qwen3-30b-a3b",
       "first_solved_at": "2026-11-27T07:55:25.980Z",
       "last_pushed_at": "2026-11-27T07:55:25.980Z"
+    },
+    "intuition:fade-to-static": {
+      "kind": "intuition",
+      "id": "fade-to-static",
+      "title": "Fade to static",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/fade-to-static",
+      "path": "intuition/fade-to-static-fade-to-static",
+      "first_solved_at": "2026-12-09T12:54:32.890Z",
+      "last_pushed_at": "2026-12-09T12:54:32.890Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
