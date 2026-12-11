@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**136** solved · 72 problems · 0 labs · 63 math · 1 intuition
+**137** solved · 72 problems · 0 labs · 64 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -152,6 +152,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-11-01 | [solution](math/0026-maximum-likelihood-and-map) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-11-01 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
 | [Risk Functions of Estimators: Mean, Median, Constant and Shrinkage; Bayes Risk and Minimax](https://www.deep-ml.com/math-problems/397) | hard | 2026-11-05 | [solution](math/0397-risk-functions-of-estimators-mean-median-constant-and-shrinkage-bayes-risk-and-minimax) |
+| [The DDPM Objective: Per-Step KL and the Noise-Prediction Reparameterization](https://www.deep-ml.com/math-problems/246) | hard | 2026-12-11 | [solution](math/0246-the-ddpm-objective-per-step-kl-and-the-noise-prediction-reparameterization) |
 
 ## Intuition
 

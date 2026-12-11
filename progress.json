@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:16:52.559Z",
+  "generated_at": "2026-12-11T13:25:31.779Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1642,6 +1642,17 @@
       "path": "math/0245-signal-to-noise-ratio-and-schedule-design",
       "first_solved_at": "2026-12-11T03:16:51.796Z",
       "last_pushed_at": "2026-12-11T03:16:51.796Z"
+    },
+    "math:246": {
+      "kind": "math",
+      "id": "246",
+      "title": "The DDPM Objective: Per-Step KL and the Noise-Prediction Reparameterization",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/246",
+      "path": "math/0246-the-ddpm-objective-per-step-kl-and-the-noise-prediction-reparameterization",
+      "first_solved_at": "2026-12-11T13:25:30.248Z",
+      "last_pushed_at": "2026-12-11T13:25:30.248Z"
     }
   }
 }
