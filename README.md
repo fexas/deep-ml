@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**135** solved · 72 problems · 0 labs · 62 math · 1 intuition
+**136** solved · 72 problems · 0 labs · 63 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -131,6 +131,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Regression Tree Splits as Variance Reduction](https://www.deep-ml.com/math-problems/150) | medium | 2026-11-15 | [solution](math/0150-regression-tree-splits-as-variance-reduction) |
 | [Regression Trees and Recursive Binary Splitting](https://www.deep-ml.com/math-problems/112) | medium | 2026-11-15 | [solution](math/0112-regression-trees-and-recursive-binary-splitting) |
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-10-31 | [solution](math/0031-regularization-and-generalization) |
+| [Signal-to-Noise Ratio and Schedule Design](https://www.deep-ml.com/math-problems/245) | medium | 2026-12-11 | [solution](math/0245-signal-to-noise-ratio-and-schedule-design) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-10-29 | [solution](math/0013-solving-linear-systems) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-11-03 | [solution](math/0027-statistical-inference) |
 | [The Information Inequality: Jensen's Proof, Extra Bits and the Uniform Maximum](https://www.deep-ml.com/math-problems/371) | medium | 2026-11-08 | [solution](math/0371-the-information-inequality-jensen-s-proof-extra-bits-and-the-uniform-maximum) |

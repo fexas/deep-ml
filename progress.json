@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:52:13.003Z",
+  "generated_at": "2026-12-11T03:16:52.559Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1631,6 +1631,17 @@
       "path": "math/0137-ddpm-forward-process-variance-schedule",
       "first_solved_at": "2026-12-10T11:52:10.196Z",
       "last_pushed_at": "2026-12-10T11:52:10.196Z"
+    },
+    "math:245": {
+      "kind": "math",
+      "id": "245",
+      "title": "Signal-to-Noise Ratio and Schedule Design",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/245",
+      "path": "math/0245-signal-to-noise-ratio-and-schedule-design",
+      "first_solved_at": "2026-12-11T03:16:51.796Z",
+      "last_pushed_at": "2026-12-11T03:16:51.796Z"
     }
   }
 }
