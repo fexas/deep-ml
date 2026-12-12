@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**137** solved · 72 problems · 0 labs · 64 math · 1 intuition
+**138** solved · 72 problems · 0 labs · 65 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -112,6 +112,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Contraction of the Bellman Operators and Value-Iteration Error](https://www.deep-ml.com/math-problems/220) | medium | 2026-11-26 | [solution](math/0220-contraction-of-the-bellman-operators-and-value-iteration-error) |
 | [Credible Intervals vs Confidence Intervals](https://www.deep-ml.com/math-problems/89) | medium | 2026-11-12 | [solution](math/0089-credible-intervals-vs-confidence-intervals) |
 | [DDPM Forward-Process Variance Schedule](https://www.deep-ml.com/math-problems/137) | medium | 2026-12-10 | [solution](math/0137-ddpm-forward-process-variance-schedule) |
+| [Denoising Score Matching and Tweedie's Formula](https://www.deep-ml.com/math-problems/247) | medium | 2026-12-12 | [solution](math/0247-denoising-score-matching-and-tweedie-s-formula) |
 | [Differential Entropy: Negative Values, Quantization Bits and the Gaussian](https://www.deep-ml.com/math-problems/370) | medium | 2026-11-07 | [solution](math/0370-differential-entropy-negative-values-quantization-bits-and-the-gaussian) |
 | [ELBO Decomposition with Gaussian KL](https://www.deep-ml.com/math-problems/136) | medium | 2026-11-02 | [solution](math/0136-elbo-decomposition-with-gaussian-kl) |
 | [Few Large Experts or Many Small Ones](https://www.deep-ml.com/math-problems/341) | medium | 2026-11-27 | [solution](math/0341-few-large-experts-or-many-small-ones) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:25:31.779Z",
+  "generated_at": "2026-12-12T07:49:27.907Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1653,6 +1653,17 @@
       "path": "math/0246-the-ddpm-objective-per-step-kl-and-the-noise-prediction-reparameterization",
       "first_solved_at": "2026-12-11T13:25:30.248Z",
       "last_pushed_at": "2026-12-11T13:25:30.248Z"
+    },
+    "math:247": {
+      "kind": "math",
+      "id": "247",
+      "title": "Denoising Score Matching and Tweedie's Formula",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/247",
+      "path": "math/0247-denoising-score-matching-and-tweedie-s-formula",
+      "first_solved_at": "2026-12-12T07:49:27.080Z",
+      "last_pushed_at": "2026-12-12T07:49:27.080Z"
     }
   }
 }
