@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:49:27.907Z",
+  "generated_at": "2026-12-12T08:58:24.755Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1664,6 +1664,17 @@
       "path": "math/0247-denoising-score-matching-and-tweedie-s-formula",
       "first_solved_at": "2026-12-12T07:49:27.080Z",
       "last_pushed_at": "2026-12-12T07:49:27.080Z"
+    },
+    "math:248": {
+      "kind": "math",
+      "id": "248",
+      "title": "Langevin Dynamics and Annealed Sampling",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/248",
+      "path": "math/0248-langevin-dynamics-and-annealed-sampling",
+      "first_solved_at": "2026-12-12T08:58:23.228Z",
+      "last_pushed_at": "2026-12-12T08:58:23.228Z"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**138** solved · 72 problems · 0 labs · 65 math · 1 intuition
+**139** solved · 72 problems · 0 labs · 66 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -119,6 +119,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Bandits as Stochastic Gradient Ascent](https://www.deep-ml.com/math-problems/219) | medium | 2026-11-25 | [solution](math/0219-gradient-bandits-as-stochastic-gradient-ascent) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-11-02 | [solution](math/0024-information-theory-entropy) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-10-29 | [solution](math/0012-inverse-and-rank) |
+| [Langevin Dynamics and Annealed Sampling](https://www.deep-ml.com/math-problems/248) | medium | 2026-12-12 | [solution](math/0248-langevin-dynamics-and-annealed-sampling) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-11-01 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [Least Squares as Maximum Likelihood under Gaussian Noise](https://www.deep-ml.com/math-problems/156) | medium | 2026-11-11 | [solution](math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise) |
 | [LOOCV vs $k$-Fold: the Bias-Variance of $k$](https://www.deep-ml.com/math-problems/80) | medium | 2026-11-01 | [solution](math/0080-loocv-vs-k-fold-the-bias-variance-of-k) |
