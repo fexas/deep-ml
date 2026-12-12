@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:58:24.755Z",
+  "generated_at": "2026-12-12T11:38:17.467Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1675,6 +1675,17 @@
       "path": "math/0248-langevin-dynamics-and-annealed-sampling",
       "first_solved_at": "2026-12-12T08:58:23.228Z",
       "last_pushed_at": "2026-12-12T08:58:23.228Z"
+    },
+    "math:249": {
+      "kind": "math",
+      "id": "249",
+      "title": "Diffusion as an SDE: Forward, Reverse and the Probability-Flow ODE",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/249",
+      "path": "math/0249-diffusion-as-an-sde-forward-reverse-and-the-probability-flow-ode",
+      "first_solved_at": "2026-12-12T11:38:16.075Z",
+      "last_pushed_at": "2026-12-12T11:38:16.075Z"
     }
   }
 }

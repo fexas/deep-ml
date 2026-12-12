@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**139** solved · 72 problems · 0 labs · 66 math · 1 intuition
+**140** solved · 72 problems · 0 labs · 67 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -147,6 +147,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Width versus Depth: gpt-oss-20b and Qwen3-30B-A3B](https://www.deep-ml.com/math-problems/340) | medium | 2026-11-27 | [solution](math/0340-width-versus-depth-gpt-oss-20b-and-qwen3-30b-a3b) |
 | [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-11-12 | [solution](math/0028-bayesian-methods) |
 | [Data Processing, Sufficient Statistics and Fano's Lower Bound on Error](https://www.deep-ml.com/math-problems/374) | hard | 2026-11-08 | [solution](math/0374-data-processing-sufficient-statistics-and-fano-s-lower-bound-on-error) |
+| [Diffusion as an SDE: Forward, Reverse and the Probability-Flow ODE](https://www.deep-ml.com/math-problems/249) | hard | 2026-12-12 | [solution](math/0249-diffusion-as-an-sde-forward-reverse-and-the-probability-flow-ode) |
 | [Forward vs Reverse KL: M-Projection, I-Projection and Three Minima](https://www.deep-ml.com/math-problems/372) | hard | 2026-11-08 | [solution](math/0372-forward-vs-reverse-kl-m-projection-i-projection-and-three-minima) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-11-01 | [solution](math/0118-interpolation-and-double-descent) |
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-11-02 | [solution](math/0025-kl-divergence) |
