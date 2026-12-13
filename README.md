@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**141** solved · 72 problems · 0 labs · 68 math · 1 intuition
+**142** solved · 72 problems · 0 labs · 69 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -108,6 +108,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Best Subset and Stepwise Selection](https://www.deep-ml.com/math-problems/107) | medium | 2026-11-01 | [solution](math/0107-best-subset-and-stepwise-selection) |
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-11-01 | [solution](math/0039-bias-variance-decomposition) |
 | [Classification Trees: Gini, Entropy and Information Gain](https://www.deep-ml.com/math-problems/113) | medium | 2026-11-15 | [solution](math/0113-classification-trees-gini-entropy-and-information-gain) |
+| [Classifier and Classifier-Free Guidance](https://www.deep-ml.com/math-problems/251) | medium | 2026-12-13 | [solution](math/0251-classifier-and-classifier-free-guidance) |
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-11-02 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
 | [Contraction of the Bellman Operators and Value-Iteration Error](https://www.deep-ml.com/math-problems/220) | medium | 2026-11-26 | [solution](math/0220-contraction-of-the-bellman-operators-and-value-iteration-error) |
 | [Credible Intervals vs Confidence Intervals](https://www.deep-ml.com/math-problems/89) | medium | 2026-11-12 | [solution](math/0089-credible-intervals-vs-confidence-intervals) |

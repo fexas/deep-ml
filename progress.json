@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:57:49.692Z",
+  "generated_at": "2026-12-13T04:11:37.429Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1697,6 +1697,17 @@
       "path": "math/0250-ddim-non-markovian-forward-processes-and-deterministic-sampling",
       "first_solved_at": "2026-12-13T01:57:48.578Z",
       "last_pushed_at": "2026-12-13T01:57:48.578Z"
+    },
+    "math:251": {
+      "kind": "math",
+      "id": "251",
+      "title": "Classifier and Classifier-Free Guidance",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/251",
+      "path": "math/0251-classifier-and-classifier-free-guidance",
+      "first_solved_at": "2026-12-13T04:11:36.652Z",
+      "last_pushed_at": "2026-12-13T04:11:36.652Z"
     }
   }
 }
