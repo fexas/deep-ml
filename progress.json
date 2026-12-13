@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:11:37.429Z",
+  "generated_at": "2026-12-13T04:44:40.637Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1708,6 +1708,17 @@
       "path": "math/0251-classifier-and-classifier-free-guidance",
       "first_solved_at": "2026-12-13T04:11:36.652Z",
       "last_pushed_at": "2026-12-13T04:11:36.652Z"
+    },
+    "math:252": {
+      "kind": "math",
+      "id": "252",
+      "title": "Flow Matching with Gaussian Probability Paths",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/252",
+      "path": "math/0252-flow-matching-with-gaussian-probability-paths",
+      "first_solved_at": "2026-12-13T04:44:38.942Z",
+      "last_pushed_at": "2026-12-13T04:44:38.942Z"
     }
   }
 }

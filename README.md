@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**142** solved · 72 problems · 0 labs · 69 math · 1 intuition
+**143** solved · 72 problems · 0 labs · 70 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -118,6 +118,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Differential Entropy: Negative Values, Quantization Bits and the Gaussian](https://www.deep-ml.com/math-problems/370) | medium | 2026-11-07 | [solution](math/0370-differential-entropy-negative-values-quantization-bits-and-the-gaussian) |
 | [ELBO Decomposition with Gaussian KL](https://www.deep-ml.com/math-problems/136) | medium | 2026-11-02 | [solution](math/0136-elbo-decomposition-with-gaussian-kl) |
 | [Few Large Experts or Many Small Ones](https://www.deep-ml.com/math-problems/341) | medium | 2026-11-27 | [solution](math/0341-few-large-experts-or-many-small-ones) |
+| [Flow Matching with Gaussian Probability Paths](https://www.deep-ml.com/math-problems/252) | medium | 2026-12-13 | [solution](math/0252-flow-matching-with-gaussian-probability-paths) |
 | [Gradient Bandits as Stochastic Gradient Ascent](https://www.deep-ml.com/math-problems/219) | medium | 2026-11-25 | [solution](math/0219-gradient-bandits-as-stochastic-gradient-ascent) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-11-02 | [solution](math/0024-information-theory-entropy) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-10-29 | [solution](math/0012-inverse-and-rank) |
