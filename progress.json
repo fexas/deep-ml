@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:38:17.467Z",
+  "generated_at": "2026-12-13T01:57:49.692Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1686,6 +1686,17 @@
       "path": "math/0249-diffusion-as-an-sde-forward-reverse-and-the-probability-flow-ode",
       "first_solved_at": "2026-12-12T11:38:16.075Z",
       "last_pushed_at": "2026-12-12T11:38:16.075Z"
+    },
+    "math:250": {
+      "kind": "math",
+      "id": "250",
+      "title": "DDIM: Non-Markovian Forward Processes and Deterministic Sampling",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/250",
+      "path": "math/0250-ddim-non-markovian-forward-processes-and-deterministic-sampling",
+      "first_solved_at": "2026-12-13T01:57:48.578Z",
+      "last_pushed_at": "2026-12-13T01:57:48.578Z"
     }
   }
 }
