@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**144** solved · 73 problems · 0 labs · 70 math · 1 intuition
+**145** solved · 74 problems · 0 labs · 70 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -63,6 +63,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-11-02 | [solution](problems/0205-entropy-cross-entropy) |
 | [Evaluate Expected Value in a Markov Decision Process](https://www.deep-ml.com/problems/166) | medium | 2026-11-26 | [solution](problems/0166-evaluate-expected-value-in-a-markov-decision-process) |
 | [Find the Best Gini-Based Split for a Binary Decision Tree](https://www.deep-ml.com/problems/138) | medium | 2026-11-15 | [solution](problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree) |
+| [Forward Diffusion Process](https://www.deep-ml.com/problems/303) | medium | 2026-12-15 | [solution](problems/0303-forward-diffusion-process) |
 | [Forward vs Reverse KL: Fit One Gaussian to a Bimodal Mixture](https://www.deep-ml.com/problems/1735) | medium | 2026-11-08 | [solution](problems/1735-forward-vs-reverse-kl-fit-one-gaussian-to-a-bimodal-mixture) |
 | [Gaussian Elimination for Solving Linear Systems](https://www.deep-ml.com/problems/58) | medium | 2026-10-29 | [solution](problems/0058-gaussian-elimination-for-solving-linear-systems) |
 | [Implement Decision Tree for Regression](https://www.deep-ml.com/problems/286) | medium | 2026-11-16 | [solution](problems/0286-implement-decision-tree-for-regression) |
