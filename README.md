@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**143** solved · 72 problems · 0 labs · 70 math · 1 intuition
+**144** solved · 73 problems · 0 labs · 70 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -58,6 +58,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Conditional Probability from Joint Distribution](https://www.deep-ml.com/problems/180) | medium | 2026-11-12 | [solution](problems/0180-conditional-probability-from-joint-distribution) |
 | [Continuous MI: Gaussian Closed Form vs Histogram Plug-in with Scott's Rule](https://www.deep-ml.com/problems/1734) | medium | 2026-11-07 | [solution](problems/1734-continuous-mi-gaussian-closed-form-vs-histogram-plug-in-with-scott-s-rule) |
 | [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-10-30 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
+| [Diffusion Reconstruction Loss](https://www.deep-ml.com/problems/302) | medium | 2026-12-15 | [solution](problems/0302-diffusion-reconstruction-loss) |
 | [Elastic Net Regression via Gradient Descent](https://www.deep-ml.com/problems/139) | medium | 2026-11-01 | [solution](problems/0139-elastic-net-regression-via-gradient-descent) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-11-02 | [solution](problems/0205-entropy-cross-entropy) |
 | [Evaluate Expected Value in a Markov Decision Process](https://www.deep-ml.com/problems/166) | medium | 2026-11-26 | [solution](problems/0166-evaluate-expected-value-in-a-markov-decision-process) |

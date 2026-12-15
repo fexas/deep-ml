@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:44:40.637Z",
+  "generated_at": "2026-12-15T06:27:17.913Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1719,6 +1719,19 @@
       "path": "math/0252-flow-matching-with-gaussian-probability-paths",
       "first_solved_at": "2026-12-13T04:44:38.942Z",
       "last_pushed_at": "2026-12-13T04:44:38.942Z"
+    },
+    "problem:302": {
+      "kind": "problem",
+      "id": "302",
+      "title": "Diffusion Reconstruction Loss",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/302",
+      "path": "problems/0302-diffusion-reconstruction-loss",
+      "first_solved_at": "2026-12-15T06:27:16.169Z",
+      "last_pushed_at": "2026-12-15T06:27:16.169Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
