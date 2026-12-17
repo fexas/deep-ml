@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:33:16.974Z",
+  "generated_at": "2026-12-17T08:13:04.987Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1784,6 +1784,19 @@
       "last_pushed_at": "2026-12-17T03:33:15.086Z",
       "language": "python",
       "lines": 83
+    },
+    "problem:400": {
+      "kind": "problem",
+      "id": "400",
+      "title": "Noise Prediction Loss for Diffusion Training",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/400",
+      "path": "problems/0400-noise-prediction-loss-for-diffusion-training",
+      "first_solved_at": "2026-12-17T08:13:01.931Z",
+      "last_pushed_at": "2026-12-17T08:13:01.931Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
