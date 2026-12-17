@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:13:04.987Z",
+  "generated_at": "2026-12-17T09:02:48.138Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1797,6 +1797,19 @@
       "last_pushed_at": "2026-12-17T08:13:01.931Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:1561": {
+      "kind": "problem",
+      "id": "1561",
+      "title": "Min-SNR Loss Weighting for Diffusion Training",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1561",
+      "path": "problems/1561-min-snr-loss-weighting-for-diffusion-training",
+      "first_solved_at": "2026-12-17T09:02:45.050Z",
+      "last_pushed_at": "2026-12-17T09:02:45.050Z",
+      "language": "python",
+      "lines": 60
     }
   }
 }
