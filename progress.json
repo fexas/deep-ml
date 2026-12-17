@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:03:03.170Z",
+  "generated_at": "2026-12-17T03:33:16.974Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1771,6 +1771,19 @@
       "last_pushed_at": "2026-12-17T02:03:01.538Z",
       "language": "python",
       "lines": 43
+    },
+    "problem:1555": {
+      "kind": "problem",
+      "id": "1555",
+      "title": "SNR and Log-SNR of a Noise Schedule",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1555",
+      "path": "problems/1555-snr-and-log-snr-of-a-noise-schedule",
+      "first_solved_at": "2026-12-17T03:33:15.086Z",
+      "last_pushed_at": "2026-12-17T03:33:15.086Z",
+      "language": "python",
+      "lines": 83
     }
   }
 }
