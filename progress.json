@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:51:44.743Z",
+  "generated_at": "2026-12-18T09:01:15.390Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1823,6 +1823,19 @@
       "last_pushed_at": "2026-12-17T12:51:41.236Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:404": {
+      "kind": "problem",
+      "id": "404",
+      "title": "Implement Score Matching for Score-Based Diffusion",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/404",
+      "path": "problems/0404-implement-score-matching-for-score-based-diffusion",
+      "first_solved_at": "2026-12-18T09:01:14.557Z",
+      "last_pushed_at": "2026-12-18T09:01:14.557Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }

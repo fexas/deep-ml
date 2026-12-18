@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**151** solved · 80 problems · 0 labs · 70 math · 1 intuition
+**152** solved · 81 problems · 0 labs · 70 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Decision Tree for Regression](https://www.deep-ml.com/problems/286) | medium | 2026-11-16 | [solution](problems/0286-implement-decision-tree-for-regression) |
 | [Implement Entropy-based Split Selection](https://www.deep-ml.com/problems/284) | medium | 2026-11-16 | [solution](problems/0284-implement-entropy-based-split-selection) |
 | [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2026-10-30 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |
+| [Implement Score Matching for Score-Based Diffusion](https://www.deep-ml.com/problems/404) | medium | 2026-12-18 | [solution](problems/0404-implement-score-matching-for-score-based-diffusion) |
 | [Implement the Huber Loss Function](https://www.deep-ml.com/problems/192) | medium | 2026-10-30 | [solution](problems/0192-implement-the-huber-loss-function) |
 | [Implement Variational Autoencoder (VAE) Loss (ELBO)](https://www.deep-ml.com/problems/393) | medium | 2026-11-02 | [solution](problems/0393-implement-variational-autoencoder-vae-loss-elbo) |
 | [Lagrange Multipliers for Constrained Quadratic Optimization](https://www.deep-ml.com/problems/314) | medium | 2026-10-31 | [solution](problems/0314-lagrange-multipliers-for-constrained-quadratic-optimization) |
