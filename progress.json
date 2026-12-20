@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:40:25.503Z",
+  "generated_at": "2026-12-20T03:05:59.826Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1862,6 +1862,19 @@
       "last_pushed_at": "2026-12-20T02:40:24.697Z",
       "language": "python",
       "lines": 92
+    },
+    "problem:398": {
+      "kind": "problem",
+      "id": "398",
+      "title": "DDIM Deterministic Sampling Step",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/398",
+      "path": "problems/0398-ddim-deterministic-sampling-step",
+      "first_solved_at": "2026-12-20T03:05:58.654Z",
+      "last_pushed_at": "2026-12-20T03:05:58.654Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
