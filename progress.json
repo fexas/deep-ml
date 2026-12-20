@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:28:03.397Z",
+  "generated_at": "2026-12-20T13:19:58.773Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1888,6 +1888,19 @@
       "last_pushed_at": "2026-12-20T08:28:01.898Z",
       "language": "python",
       "lines": 58
+    },
+    "problem:402": {
+      "kind": "problem",
+      "id": "402",
+      "title": "Latent Diffusion Encoding and Decoding",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/402",
+      "path": "problems/0402-latent-diffusion-encoding-and-decoding",
+      "first_solved_at": "2026-12-20T13:19:57.898Z",
+      "last_pushed_at": "2026-12-20T13:19:57.898Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
