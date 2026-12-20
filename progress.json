@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:05:59.826Z",
+  "generated_at": "2026-12-20T08:28:03.397Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1875,6 +1875,19 @@
       "last_pushed_at": "2026-12-20T03:05:58.654Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:397": {
+      "kind": "problem",
+      "id": "397",
+      "title": "Classifier-Free Guidance for Conditional Diffusion",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/397",
+      "path": "problems/0397-classifier-free-guidance-for-conditional-diffusion",
+      "first_solved_at": "2026-12-20T08:28:01.898Z",
+      "last_pushed_at": "2026-12-20T08:28:01.898Z",
+      "language": "python",
+      "lines": 58
     }
   }
 }
