@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:31:50.745Z",
+  "generated_at": "2026-12-20T02:40:25.503Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1849,6 +1849,19 @@
       "last_pushed_at": "2026-12-18T16:31:49.730Z",
       "language": "python",
       "lines": 51
+    },
+    "problem:1560": {
+      "kind": "problem",
+      "id": "1560",
+      "title": "v-Prediction: Converting Between Epsilon, x0 and v",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1560",
+      "path": "problems/1560-v-prediction-converting-between-epsilon-x0-and-v",
+      "first_solved_at": "2026-12-20T02:40:24.697Z",
+      "last_pushed_at": "2026-12-20T02:40:24.697Z",
+      "language": "python",
+      "lines": 92
     }
   }
 }
