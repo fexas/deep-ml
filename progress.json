@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:04:58.014Z",
+  "generated_at": "2026-12-24T01:16:53.649Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1912,6 +1912,17 @@
       "path": "math/0825-why-latent-diffusion-leaves-pixel-space-perceptual-compression-then-diffusion",
       "first_solved_at": "2026-12-24T00:04:57.075Z",
       "last_pushed_at": "2026-12-24T00:04:57.075Z"
+    },
+    "math:827": {
+      "kind": "math",
+      "id": "827",
+      "title": "Classifier-Free Guidance in Latent Diffusion: The Scale s, Two Passes per Step and What It Trades",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/827",
+      "path": "math/0827-classifier-free-guidance-in-latent-diffusion-the-scale-s-two-passes-per-step-and-what-it-trades",
+      "first_solved_at": "2026-12-24T01:16:52.255Z",
+      "last_pushed_at": "2026-12-24T01:16:52.255Z"
     }
   }
 }
