@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:16:53.649Z",
+  "generated_at": "2026-12-24T01:27:22.600Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1923,6 +1923,17 @@
       "path": "math/0827-classifier-free-guidance-in-latent-diffusion-the-scale-s-two-passes-per-step-and-what-it-trades",
       "first_solved_at": "2026-12-24T01:16:52.255Z",
       "last_pushed_at": "2026-12-24T01:16:52.255Z"
+    },
+    "math:828": {
+      "kind": "math",
+      "id": "828",
+      "title": "The Latent's Scale Sets the Signal-to-Noise Ratio: Rescaling and Convolutional Sampling Beyond the Training Size",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/828",
+      "path": "math/0828-the-latent-s-scale-sets-the-signal-to-noise-ratio-rescaling-and-convolutional-sampling-beyond-the-training-size",
+      "first_solved_at": "2026-12-24T01:27:21.689Z",
+      "last_pushed_at": "2026-12-24T01:27:21.689Z"
     }
   }
 }
