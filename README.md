@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**160** solved · 86 problems · 0 labs · 73 math · 1 intuition
+**161** solved · 86 problems · 0 labs · 74 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -106,6 +106,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Discounted Return and the Geometric Series](https://www.deep-ml.com/math-problems/54) | easy | 2026-11-26 | [solution](math/0054-discounted-return-and-the-geometric-series) |
 | [Joint and Conditional Entropy on the Even/Prime Numbers](https://www.deep-ml.com/math-problems/369) | easy | 2026-11-15 | [solution](math/0369-joint-and-conditional-entropy-on-the-even-prime-numbers) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-10-28 | [solution](math/0009-matrix-basics) |
+| [Model Compute Against Sampling Compute: Why More Sampling Steps Do Not Rescue a Small DiT](https://www.deep-ml.com/math-problems/841) | easy | 2026-12-25 | [solution](math/0841-model-compute-against-sampling-compute-why-more-sampling-steps-do-not-rescue-a-small-dit) |
 | [Model Selection: CV, AIC, and BIC](https://www.deep-ml.com/math-problems/43) | easy | 2026-11-01 | [solution](math/0043-model-selection-cv-aic-and-bic) |
 | [Multi-Armed Bandits: Regret and UCB](https://www.deep-ml.com/math-problems/61) | easy | 2026-11-24 | [solution](math/0061-multi-armed-bandits-regret-and-ucb) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-11-01 | [solution](math/0019-probability-fundamentals) |
