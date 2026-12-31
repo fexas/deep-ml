@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:55:20.249Z",
+  "generated_at": "2026-12-31T00:08:14.619Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -1945,6 +1945,19 @@
       "path": "math/0841-model-compute-against-sampling-compute-why-more-sampling-steps-do-not-rescue-a-small-dit",
       "first_solved_at": "2026-12-25T01:55:18.360Z",
       "last_pushed_at": "2026-12-25T01:55:18.360Z"
+    },
+    "problem:1220": {
+      "kind": "problem",
+      "id": "1220",
+      "title": "Create and Inspect a Tensor",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1220",
+      "path": "problems/1220-create-and-inspect-a-tensor",
+      "first_solved_at": "2026-12-31T00:08:13.601Z",
+      "last_pushed_at": "2026-12-31T00:08:13.601Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
