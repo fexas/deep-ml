@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**176** solved · 101 problems · 0 labs · 74 math · 1 intuition
+**177** solved · 102 problems · 0 labs · 74 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -85,6 +85,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Forward vs Reverse KL: Fit One Gaussian to a Bimodal Mixture](https://www.deep-ml.com/problems/1735) | medium | 2026-11-08 | [solution](problems/1735-forward-vs-reverse-kl-fit-one-gaussian-to-a-bimodal-mixture) |
 | [Gaussian Elimination for Solving Linear Systems](https://www.deep-ml.com/problems/58) | medium | 2026-10-29 | [solution](problems/0058-gaussian-elimination-for-solving-linear-systems) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-31 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
+| [Implement a Custom `autograd.Function`](https://www.deep-ml.com/problems/903) | medium | 2026-12-31 | [solution](problems/0903-implement-a-custom-autograd-function) |
 | [Implement DDPM Reverse Sampling Step](https://www.deep-ml.com/problems/396) | medium | 2026-12-17 | [solution](problems/0396-implement-ddpm-reverse-sampling-step) |
 | [Implement Decision Tree for Regression](https://www.deep-ml.com/problems/286) | medium | 2026-11-16 | [solution](problems/0286-implement-decision-tree-for-regression) |
 | [Implement Entropy-based Split Selection](https://www.deep-ml.com/problems/284) | medium | 2026-11-16 | [solution](problems/0284-implement-entropy-based-split-selection) |
