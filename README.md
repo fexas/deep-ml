@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**163** solved · 88 problems · 0 labs · 74 math · 1 intuition
+**164** solved · 89 problems · 0 labs · 74 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Measure Disorder in Apple Colors](https://www.deep-ml.com/problems/108) | easy | 2026-11-15 | [solution](problems/0108-measure-disorder-in-apple-colors) |
 | [Min-SNR Loss Weighting for Diffusion Training](https://www.deep-ml.com/problems/1561) | easy | 2026-12-17 | [solution](problems/1561-min-snr-loss-weighting-for-diffusion-training) |
 | [Reparameterization Trick and the VAE Prior KL](https://www.deep-ml.com/problems/1384) | easy | 2026-11-02 | [solution](problems/1384-reparameterization-trick-and-the-vae-prior-kl) |
+| [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2026-12-31 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
 | [Sampling Distribution of the Mean](https://www.deep-ml.com/problems/181) | easy | 2026-11-01 | [solution](problems/0181-sampling-distribution-of-the-mean) |
 | [Smooth L1 Loss with a Beta Parameter](https://www.deep-ml.com/problems/1372) | easy | 2026-10-30 | [solution](problems/1372-smooth-l1-loss-with-a-beta-parameter) |
 | [SNR and Log-SNR of a Noise Schedule](https://www.deep-ml.com/problems/1555) | easy | 2026-12-17 | [solution](problems/1555-snr-and-log-snr-of-a-noise-schedule) |
