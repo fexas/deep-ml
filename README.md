@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**171** solved · 96 problems · 0 labs · 74 math · 1 intuition
+**172** solved · 97 problems · 0 labs · 74 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -105,6 +105,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Risk Functions of Mean, Median and Shrinkage Estimators](https://www.deep-ml.com/problems/1761) | medium | 2026-11-05 | [solution](problems/1761-risk-functions-of-mean-median-and-shrinkage-estimators) |
 | [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-11-26 | [solution](problems/0132-simulate-markov-chain-transitions) |
 | [Stochastic Gradient Descent Step for Linear Regression](https://www.deep-ml.com/problems/802) | medium | 2026-10-20 | [solution](problems/0802-stochastic-gradient-descent-step-for-linear-regression) |
+| [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-12-31 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 | [v-Prediction: Converting Between Epsilon, x0 and v](https://www.deep-ml.com/problems/1560) | medium | 2026-12-20 | [solution](problems/1560-v-prediction-converting-between-epsilon-x0-and-v) |
 | [Reverse-SDE and Probability-Flow ODE Samplers](https://www.deep-ml.com/problems/1559) | hard | 2026-12-18 | [solution](problems/1559-reverse-sde-and-probability-flow-ode-samplers) |
 | [Variational Inference: ELBO Computation](https://www.deep-ml.com/problems/206) | hard | 2026-11-02 | [solution](problems/0206-variational-inference-elbo-computation) |
