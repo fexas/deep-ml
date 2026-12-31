@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**173** solved · 98 problems · 0 labs · 74 math · 1 intuition
+**174** solved · 99 problems · 0 labs · 74 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -102,6 +102,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Mutual Information](https://www.deep-ml.com/problems/204) | medium | 2026-11-15 | [solution](problems/0204-mutual-information) |
 | [Noise Prediction Loss for Diffusion Training](https://www.deep-ml.com/problems/400) | medium | 2026-12-17 | [solution](problems/0400-noise-prediction-loss-for-diffusion-training) |
 | [Numerical Gradient Checking](https://www.deep-ml.com/problems/313) | medium | 2026-10-30 | [solution](problems/0313-numerical-gradient-checking) |
+| [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-12-31 | [solution](problems/1219-one-training-step) |
 | [Partial Derivatives of Multivariable Functions](https://www.deep-ml.com/problems/215) | medium | 2026-10-29 | [solution](problems/0215-partial-derivatives-of-multivariable-functions) |
 | [Risk Functions of Mean, Median and Shrinkage Estimators](https://www.deep-ml.com/problems/1761) | medium | 2026-11-05 | [solution](problems/1761-risk-functions-of-mean-median-and-shrinkage-estimators) |
 | [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-11-26 | [solution](problems/0132-simulate-markov-chain-transitions) |
