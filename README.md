@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**177** solved · 102 problems · 0 labs · 74 math · 1 intuition
+**178** solved · 102 problems · 0 labs · 74 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -199,6 +199,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Fade to static](https://www.deep-ml.com/intuition/fade-to-static) | easy | 2026-12-09 | [solution](intuition/fade-to-static-fade-to-static) |
+| [Same rule everywhere](https://www.deep-ml.com/intuition/same-rule-everywhere) | easy | 2027-01-01 | [solution](intuition/same-rule-everywhere-same-rule-everywhere) |
 
 ---
 
