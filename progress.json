@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:06:16.362Z",
+  "generated_at": "2027-01-02T07:11:35.484Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -2192,6 +2192,19 @@
       "last_pushed_at": "2027-01-02T04:06:15.427Z",
       "language": "python",
       "lines": 15
+    },
+    "intuition:how-far-is-it": {
+      "kind": "intuition",
+      "id": "how-far-is-it",
+      "title": "How far is it?",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/how-far-is-it",
+      "path": "intuition/how-far-is-it-how-far-is-it",
+      "first_solved_at": "2027-01-02T07:11:32.195Z",
+      "last_pushed_at": "2027-01-02T07:11:32.195Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
